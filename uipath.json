@@ -1,0 +1,11 @@
+{
+    "entryPoints": [
+        {
+            "filePath": "pinecone-mcp-server",
+            "uniqueId": "e28f5cd1-3ba9-409a-9b7a-452ab7665760",
+            "type": "mcpserver",
+            "input": {},
+            "output": {}
+        }
+    ]
+}

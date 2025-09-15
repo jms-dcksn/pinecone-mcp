@@ -1,0 +1,14 @@
+[project]
+name = "pinecone-mcp-server"
+version = "0.2.8"
+description = "Description for pinecone-mcp-server project"
+authors = [{ name = "JD", email = "jamesdickson@myemail.com" }]
+dependencies = [
+    "pinecone>=7.3.0",
+    "uipath-mcp>=0.0.102",
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "openai>=1.0.0",
+    "python-dotenv>=1.1.1",
+]
+requires-python = ">=3.11"
